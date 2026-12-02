@@ -1,5 +1,15 @@
 # ☣️ TOXIC TRILOGY // TERMINAL SET
 
+## ☣️ CONNECTED COLLECTION // TOXIC TRILOGY
+
+Two companion repositories, one connected collection. Browser cockpits require no terminal installation. The terminal guest editions have their own documented installation guides.
+
+- [Original Chaos Arcade](https://hellfire13666.github.io/TOXIC-TRILOGY/TOXIC-TRILOGY-DISCOVERY.html)
+- [Terminal Collection · 60 recipes](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/)
+- [Special Discovery Cockpit](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html)
+- [Arcade repository](https://github.com/Hellfire13666/TOXIC-TRILOGY)
+- [Terminal repository](https://github.com/Hellfire13666/TOXIC-TRILOGY-TERMINAL)
+
 [![Toxic Trilogy artwork](https://raw.githubusercontent.com/Hellfire13666/TOXIC-TRILOGY-TERMINAL/main/Neon%20Toxic%20Trilogy%20Cyber%20Terminal.png)](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/)
 
 **GLITCHBYTE PHANTOM LABS · Three terminals. Three frequencies.**
