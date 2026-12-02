@@ -8,6 +8,12 @@
 
 The guest homepage contains 20 documented educational recipes for each tool, with individual copy controls. GitHub Pages must be enabled to publish the homepage.
 
+## 🌈 SPECIAL BONUS // DISCOVERY COCKPIT
+
+[**ENTER THE INTERACTIVE DISCOVERY COCKPIT**](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html)
+
+The original browser research edition includes three themed rooms, public reference searches, topic graphs, local text study and optional findings export. No terminal installation is required for the browser edition. Public reference searches depend on external providers; results vary. The cockpit is separate from the three terminal guest editions.
+
 ## Mandatory dependencies
 
 Linux / Ubuntu or Ubuntu under WSL.
