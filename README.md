@@ -1,31 +1,112 @@
 # ☣️ TOXIC TRILOGY // TERMINAL SET
 
-**GLITCHBYTE PHANTOM LABS · Three terminals, three spectral identities**
+[![Toxic Trilogy artwork](https://raw.githubusercontent.com/Hellfire13666/TOXIC-TRILOGY-TERMINAL/main/Neon%20Toxic%20Trilogy%20Cyber%20Terminal.png)](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/)
 
-A collection of Linux public-reference research tools with distinct terminal designs.
+**GLITCHBYTE PHANTOM LABS · Three terminals. Three frequencies.**
 
-| Tool | Identity | Purpose |
-|---|---|---|
-| DORKREIGN | Toxic lime / ultraviolet | Public topic research and reference links |
-| TOXICSTING | Frosty cyan / toxic lime | Word and phrase research |
-| DEADWIRE | Crimson / burgundy | Public search results and source review |
+### [ENTER THE GUEST HEXCODEX](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/)
 
-## Guest documentation
+The guest homepage contains 20 documented educational recipes for each tool, with individual copy controls. GitHub Pages must be enabled to publish the homepage.
 
-The original guest editions and their installation instructions remain available in the [Guest HEXCODEX directory](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/ETERNAL_GUEST_HEXCODEX.md).
+## Mandatory dependencies
 
-- [DORKREIGN guide](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/tool-showcases/DORKREIGN-GUEST.md)
-- [TOXICSTING guide](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/tool-showcases/TOXICSTING-GUEST.md)
-- [DEADWIRE guide](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/tool-showcases/DEADWIRE-GUEST.md)
+Linux / Ubuntu or Ubuntu under WSL.
 
-## Release status
+```bash
+sudo apt update && sudo apt install -y git python3
+```
 
-The maintainer approved the matching terminal appearance on December 1, 2026. The exact approved local source files and their dependencies have not yet been transferred to this repository. Existing guest editions are distinct from those local builds.
+## Terminal collection
 
-No combined installer is certified yet. Existing installations and research records are not modified by this documentation.
+### DORKREIGN // TOXIC INDEX
 
-## Research principles
+Manual educational guest edition; previews ordinary topic search links without network requests or auto-save.
 
-Use lawful public reference sources, respect provider terms, and review results before sharing. A returned link does not establish accuracy, relevance or availability.
+[**Official EASY FOUR, one-paste installation and usage guide**](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/tool-showcases/DORKREIGN-GUEST.md) · [**20 copy-ready recipes**](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/#dorkreign)
+
+| Recipe | Documented command |
+|---|---|
+| 01 · Astronomy | `dorkreign astronomy --manual-only` |
+| 02 · Historical gardens | `dorkreign 'historical gardens' --manual-only` |
+| 03 · Library history | `dorkreign 'history of libraries' --manual-only` |
+| 04 · Botany | `dorkreign botany --manual-only` |
+| 05 · Programming education | `dorkreign 'Python dictionaries' --manual-only` |
+| 06 · Solar system | `dorkreign 'Solar system' --manual-only` |
+| 07 · Ocean ecosystems | `dorkreign 'Ocean ecosystems' --manual-only` |
+| 08 · Ancient pottery | `dorkreign 'Ancient pottery' --manual-only` |
+| 09 · History of mathematics | `dorkreign 'History of mathematics' --manual-only` |
+| 10 · Watercolor techniques | `dorkreign 'Watercolor techniques' --manual-only` |
+| 11 · Native wildflowers | `dorkreign 'Native wildflowers' --manual-only` |
+| 12 · Classical architecture | `dorkreign 'Classical architecture' --manual-only` |
+| 13 · Public domain literature | `dorkreign 'Public domain literature' --manual-only` |
+| 14 · History of printing | `dorkreign 'History of printing' --manual-only` |
+| 15 · Cloud formations | `dorkreign 'Cloud formations' --manual-only` |
+| 16 · Renewable energy | `dorkreign 'Renewable energy' --manual-only` |
+| 17 · Museum conservation | `dorkreign 'Museum conservation' --manual-only` |
+| 18 · Python lists | `dorkreign 'Python lists' --manual-only` |
+| 19 · Music theory | `dorkreign 'Music theory' --manual-only` |
+| 20 · Geology of volcanoes | `dorkreign 'Geology of volcanoes' --manual-only` |
+
+### TOXICSTING // VENOM SIGNAL
+
+Public educational keyword research; no username or profile lookup.
+
+[**Official EASY FOUR, one-paste installation and usage guide**](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/tool-showcases/TOXICSTING-GUEST.md) · [**20 copy-ready recipes**](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/#toxicsting)
+
+| Recipe | Documented command |
+|---|---|
+| 01 · Astronomy | `toxicsting astronomy --depth 1 --no-save` |
+| 02 · Gardening | `toxicsting 'container gardening' --depth 1 --no-save` |
+| 03 · Library history | `toxicsting 'history of libraries' --depth 1 --no-save` |
+| 04 · Read descriptions | `toxicsting 'public domain books' --depth 1 --details --no-save` |
+| 05 · Smaller reading pages | `toxicsting 'watercolor techniques' --depth 1 --page-size 10 --no-save` |
+| 06 · Solar system | `toxicsting 'Solar system' --depth 1 --no-save` |
+| 07 · Ancient libraries | `toxicsting 'Ancient libraries' --depth 1 --no-save` |
+| 08 · Botanical illustration | `toxicsting 'Botanical illustration' --depth 1 --no-save` |
+| 09 · History of printing | `toxicsting 'History of printing' --depth 1 --no-save` |
+| 10 · Classical music | `toxicsting 'Classical music' --depth 1 --no-save` |
+| 11 · Ocean currents | `toxicsting 'Ocean currents' --depth 1 --no-save --details` |
+| 12 · Public domain poetry | `toxicsting 'Public domain poetry' --depth 1 --no-save --details` |
+| 13 · Watercolor painting | `toxicsting 'Watercolor painting' --depth 1 --no-save --details` |
+| 14 · History of photography | `toxicsting 'History of photography' --depth 1 --no-save --details` |
+| 15 · Geology basics | `toxicsting 'Geology basics' --depth 1 --no-save --details` |
+| 16 · Traditional weaving | `toxicsting 'Traditional weaving' --depth 1 --no-save --page-size 10` |
+| 17 · History of mathematics | `toxicsting 'History of mathematics' --depth 1 --no-save --page-size 10` |
+| 18 · Bird migration | `toxicsting 'Bird migration' --depth 1 --no-save --page-size 10` |
+| 19 · Museum collections | `toxicsting 'Museum collections' --depth 1 --no-save --page-size 10` |
+| 20 · Renewable energy | `toxicsting 'Renewable energy' --depth 1 --no-save --page-size 10` |
+
+### DEADWIRE // TOXIC SIGNAL
+
+Public educational keyword search and source reading.
+
+[**Official EASY FOUR, one-paste installation and usage guide**](https://github.com/Hellfire13666/glitchbyte-phantom-labs/blob/main/docs/tool-showcases/DEADWIRE-GUEST.md) · [**20 copy-ready recipes**](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/#deadwire)
+
+| Recipe | Documented command |
+|---|---|
+| 01 · Astronomy | `deadwire astronomy --no-save` |
+| 02 · Museum history | `deadwire 'museum history' --no-save` |
+| 03 · Public-domain books | `deadwire 'public domain books' --details --no-save` |
+| 04 · Ten results per reading page | `deadwire 'botanical gardens' --page-size 10 --no-save` |
+| 05 · Plain terminal text | `deadwire 'watercolor techniques' --no-color --no-save` |
+| 06 · Solar system | `deadwire 'Solar system' --no-save` |
+| 07 · Ancient libraries | `deadwire 'Ancient libraries' --no-save` |
+| 08 · Botanical illustration | `deadwire 'Botanical illustration' --no-save` |
+| 09 · History of printing | `deadwire 'History of printing' --no-save` |
+| 10 · Classical music | `deadwire 'Classical music' --no-save` |
+| 11 · Ocean currents | `deadwire 'Ocean currents' --no-save --details` |
+| 12 · Public domain poetry | `deadwire 'Public domain poetry' --no-save --details` |
+| 13 · Watercolor painting | `deadwire 'Watercolor painting' --no-save --details` |
+| 14 · History of photography | `deadwire 'History of photography' --no-save --details` |
+| 15 · Geology basics | `deadwire 'Geology basics' --no-save --details` |
+| 16 · Traditional weaving | `deadwire 'Traditional weaving' --no-save --page-size 10` |
+| 17 · History of mathematics | `deadwire 'History of mathematics' --no-save --page-size 10` |
+| 18 · Bird migration | `deadwire 'Bird migration' --no-save --page-size 10` |
+| 19 · Museum collections | `deadwire 'Museum collections' --no-save --page-size 10` |
+| 20 · Renewable energy | `deadwire 'Renewable energy' --no-save --page-size 10` |
+
+## Edition and preservation
+
+These instructions refer to the existing educational guest packages in Phantom Labs HQ. They do not claim to distribute the final local matching-banner engines. The approved local terminal artwork and installations remain untouched. Fresh-system runtime verification is incomplete. Preserve existing launchers and research data. Public provider results vary; independently evaluate reference material.
 
 **Maintainer:** Hellfire13666
