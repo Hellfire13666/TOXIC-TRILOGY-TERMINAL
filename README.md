@@ -10,6 +10,15 @@ Two companion repositories, one connected collection. Browser cockpits require n
 - [Arcade repository](https://github.com/Hellfire13666/TOXIC-TRILOGY)
 - [Terminal repository](https://github.com/Hellfire13666/TOXIC-TRILOGY-TERMINAL)
 
+### ☣️ CHROMATIC SIGNAL READERS // DIRECT ACCESS
+
+[![RADIOACTIVE INDEX](https://img.shields.io/badge/DORKREIGN-RADIOACTIVE_INDEX-b4ff36?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html#reader-dork)
+[![FROST VENOM](https://img.shields.io/badge/TOXICSTING-FROST_VENOM-72dcff?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html#reader-sting)
+[![CRIMSON CASCADE](https://img.shields.io/badge/DEADWIRE-CRIMSON_CASCADE-ff4569?style=for-the-badge)](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/TOXIC-TRILOGY-DISCOVERY.html#reader-wire)
+
+Paste complete terminal results into the matching reader. Decode titles, URLs, providers and descriptions, filter and browse 100 results per page, copy reports or explicitly save TXT. Pasted text is processed in the browser; no automatic searches or saves. Do not paste confidential information.
+
+
 [![Toxic Trilogy artwork](https://raw.githubusercontent.com/Hellfire13666/TOXIC-TRILOGY-TERMINAL/main/Neon%20Toxic%20Trilogy%20Cyber%20Terminal.png)](https://hellfire13666.github.io/TOXIC-TRILOGY-TERMINAL/)
 
 **GLITCHBYTE PHANTOM LABS · Three terminals. Three frequencies.**
